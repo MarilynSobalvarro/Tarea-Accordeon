@@ -1,0 +1,42 @@
+body {
+    background-color: #fff4f7;
+    font-family: "Fredoka", sans-serif;
+    padding: 40px;
+}
+
+h1, p {
+    text-align: center;
+}
+
+details {
+    width: 600px;
+    margin: 15px auto;
+    background-color: #ffdce6;
+    border: 2px solid #f5a9bd;
+    border-radius: 10px;
+}
+
+summary {
+    padding: 20px;
+    color: #633d4b;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+details p {
+    padding: 0 20px 20px;
+    color: #704f5b;
+    line-height: 1.5;
+}
+
+/* Signo + cuando está cerrado */
+summary::after {
+    content: "+";
+    float: right;
+}
+
+/* Signo - cuando está abierto */
+details[open] summary::after {
+    content: "-";
+}
